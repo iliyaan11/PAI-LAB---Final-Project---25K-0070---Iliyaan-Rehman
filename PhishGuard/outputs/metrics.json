@@ -1,0 +1,32 @@
+{
+  "dataset": "C:\\Users\\iliya\\Documents\\PhishGuard\\data\\phishing_email.csv",
+  "stopwords_removed": false,
+  "inspection": {
+    "rows": 82486,
+    "columns": [
+      "text",
+      "label"
+    ],
+    "class_counts": {
+      "1": 42891,
+      "0": 39595
+    },
+    "missing_text": 1,
+    "missing_label": 0,
+    "duplicate_texts": 408
+  },
+  "train_size": 65660,
+  "test_size": 16416,
+  "logistic_regression": {
+    "accuracy": 0.9885477582846004,
+    "precision": 0.9854048418857871,
+    "recall": 0.9927646166413817,
+    "f1": 0.9890710382513661,
+    "confusion_matrix": {
+      "TN": 7721,
+      "FP": 126,
+      "FN": 62,
+      "TP": 8507
+    }
+  }
+}
